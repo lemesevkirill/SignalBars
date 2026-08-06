@@ -1,0 +1,13 @@
+# Visual Studio and .NET generated files
+.vs/
+**/bin/
+**/obj/
+
+# Local IDE/user files
+*.user
+*.suo
+
+# NuGet/package output
+*.nupkg
+*.snupkg
+artifacts/
