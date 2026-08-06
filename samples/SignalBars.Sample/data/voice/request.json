@@ -1,0 +1,23 @@
+{
+  "sourceExperimentRunDirectoryName": "20260804T221945Z-a-texas-367350aa",
+  "sourceExperimentRunId": "367350aa6f124bab944f79d236603b67",
+  "sourceExperimentCommandName": "experiment",
+  "sourceKind": "experiment",
+  "selectedDraftId": "draft-20260804T221945Z-367350aa-05",
+  "selectedDraftDisplayName": "05-SO-flock",
+  "selectedDraftTitle": "\u0417\u0430 \u0442\u0435\u0445\u0430\u0441\u0441\u043A\u0438\u043C \u0441\u043B\u0443\u0447\u0430\u0435\u043C \u2014 \u0441\u0438\u0441\u0442\u0435\u043C\u0430: \u043A\u0430\u043A Flock \u0441\u043E\u0437\u0434\u0430\u0435\u0442 \u043D\u0430\u0446\u0438\u043E\u043D\u0430\u043B\u044C\u043D\u0443\u044E \u0441\u0435\u0442\u044C \u0441\u043B\u0435\u0436\u043A\u0438, \u0441\u0442\u0438\u0440\u0430\u044E\u0449\u0443\u044E \u0433\u0440\u0430\u043D\u0438\u0446\u044B \u0448\u0442\u0430\u0442\u043E\u0432",
+  "selectedDraftArtifactPath": "drafts/05-SO-flock/draft.json",
+  "provider": "xai",
+  "endpointPath": "tts",
+  "baseUrl": "https://api.x.ai/v1/",
+  "voiceId": "leo",
+  "language": "en",
+  "outputFormat": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitRate": 128000
+  },
+  "withTimestamps": true,
+  "requestBody": "{\u0022text\u0022:\u0022We\\u0027ve been talking about privacy versus security for years. We talk about local cameras versus national databases. But a single search from a Texas sheriff\\u0027s office changes the terms of that debate completely.\\n\\nIt wasn\\u0027t just a bad apple. It was the system itself.\\n\\nA deputy in Texas typed a reason into a search log: \\u0022had an abortion, search for female.\\u0022 With that, a query swept across 83,000 cameras in 45 states. The source shows this is possible because of a commercial platform, Flock Safety, where over 75% of participating police departments share their local camera data into a national pool.\\n\\nAny one of them can instantly search every other network without a warrant. A deputy in Texas could search cameras in Washington or Illinois, where abortion is legal, without those states ever knowing.\\n\\nThis isn\\u0027t just about one case in Texas. This reveals that a de facto national surveillance network already exists. It was built by a private company, operated by thousands of local departments trading data for access, and it operates with almost no federal rules.\\n\\nWhen technology erases state lines, our legal protections get erased with them.\u0022,\u0022voice_id\u0022:\u0022leo\u0022,\u0022language\u0022:\u0022en\u0022,\u0022output_format\u0022:{\u0022codec\u0022:\u0022mp3\u0022,\u0022sample_rate\u0022:44100,\u0022bit_rate\u0022:128000},\u0022with_timestamps\u0022:true}",
+  "createdAt": "2026-08-05T16:18:28.0958483+00:00"
+}

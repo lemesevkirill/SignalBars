@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,80,80,48,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.10,0:00:02.06,Default,,0,0,0,,We've been talking\Nabout privacy versus
+Dialogue: 0,0:00:02.12,0:00:03.58,Default,,0,0,0,,security for years.
+Dialogue: 0,0:00:03.80,0:00:06.22,Default,,0,0,0,,We talk about local cameras\Nversus national
+Dialogue: 0,0:00:06.26,0:00:09.22,Default,,0,0,0,,databases. But a single\Nsearch from a Texas
+Dialogue: 0,0:00:09.32,0:00:11.66,Default,,0,0,0,,sheriff's office changes\Nthe terms of that
+Dialogue: 0,0:00:11.70,0:00:12.96,Default,,0,0,0,,debate completely.
+Dialogue: 0,0:00:13.32,0:00:15.06,Default,,0,0,0,,It wasn't just a bad\Napple.
+Dialogue: 0,0:00:15.24,0:00:16.65,Default,,0,0,0,,It was the system\Nitself.
+Dialogue: 0,0:00:16.98,0:00:19.42,Default,,0,0,0,,A deputy in Texas typed\Na reason into a
+Dialogue: 0,0:00:19.52,0:00:22.72,Default,,0,0,0,,search log: "had an abortion,\Nsearch for female.
+Dialogue: 0,0:00:22.72,0:00:26.33,Default,,0,0,0,," With that, a query\Nswept across 83,000
+Dialogue: 0,0:00:26.34,0:00:28.47,Default,,0,0,0,,cameras in 45\Nstates.
+Dialogue: 0,0:00:28.70,0:00:30.88,Default,,0,0,0,,The source shows this\Nis possible because
+Dialogue: 0,0:00:30.88,0:00:33.47,Default,,0,0,0,,of a commercial platform,\NFlock Safety,
+Dialogue: 0,0:00:33.68,0:00:37.10,Default,,0,0,0,,where over 75% of participating\Npolice departments
+Dialogue: 0,0:00:37.42,0:00:39.82,Default,,0,0,0,,share their local camera\Ndata into a national
+Dialogue: 0,0:00:39.90,0:00:40.36,Default,,0,0,0,,pool.
+Dialogue: 0,0:00:40.72,0:00:43.36,Default,,0,0,0,,Any one of them can instantly\Nsearch every other
+Dialogue: 0,0:00:43.42,0:00:44.99,Default,,0,0,0,,network without a\Nwarrant.
+Dialogue: 0,0:00:45.22,0:00:47.70,Default,,0,0,0,,A deputy in Texas could\Nsearch cameras in
+Dialogue: 0,0:00:47.80,0:00:49.38,Default,,0,0,0,,Washington or\NIllinois,
+Dialogue: 0,0:00:49.54,0:00:51.00,Default,,0,0,0,,where abortion is\Nlegal,
+Dialogue: 0,0:00:51.18,0:00:53.02,Default,,0,0,0,,without those states\Never knowing.
+Dialogue: 0,0:00:53.30,0:00:56.04,Default,,0,0,0,,This isn't just about\None case in Texas.
+Dialogue: 0,0:00:56.24,0:00:58.38,Default,,0,0,0,,This reveals that a\Nde facto national
+Dialogue: 0,0:00:58.44,0:01:00.74,Default,,0,0,0,,surveillance network\Nalready exists.
+Dialogue: 0,0:01:00.92,0:01:02.91,Default,,0,0,0,,It was built by a\Nprivate company,
+Dialogue: 0,0:01:03.13,0:01:05.51,Default,,0,0,0,,operated by thousands\Nof local departments
+Dialogue: 0,0:01:05.63,0:01:07.28,Default,,0,0,0,,trading data for\Naccess,
+Dialogue: 0,0:01:07.49,0:01:09.67,Default,,0,0,0,,and it operates with\Nalmost no federal
+Dialogue: 0,0:01:09.77,0:01:10.29,Default,,0,0,0,,rules.
+Dialogue: 0,0:01:10.59,0:01:13.03,Default,,0,0,0,,When technology\Nerases state lines,
+Dialogue: 0,0:01:13.13,0:01:15.21,Default,,0,0,0,,our legal protections\Nget erased with
+Dialogue: 0,0:01:15.23,0:01:15.55,Default,,0,0,0,,them.

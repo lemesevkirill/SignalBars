@@ -1,0 +1,165 @@
+1
+00:00:00,100 --> 00:00:02,060
+We've been talking
+about privacy versus
+
+2
+00:00:02,120 --> 00:00:03,580
+security for years.
+
+3
+00:00:03,800 --> 00:00:06,220
+We talk about local cameras
+versus national
+
+4
+00:00:06,260 --> 00:00:09,220
+databases. But a single
+search from a Texas
+
+5
+00:00:09,320 --> 00:00:11,660
+sheriff's office changes
+the terms of that
+
+6
+00:00:11,700 --> 00:00:12,960
+debate completely.
+
+7
+00:00:13,320 --> 00:00:15,060
+It wasn't just a bad
+apple.
+
+8
+00:00:15,240 --> 00:00:16,650
+It was the system
+itself.
+
+9
+00:00:16,980 --> 00:00:19,420
+A deputy in Texas typed
+a reason into a
+
+10
+00:00:19,520 --> 00:00:22,720
+search log: "had an abortion,
+search for female.
+
+11
+00:00:22,720 --> 00:00:26,330
+" With that, a query
+swept across 83,000
+
+12
+00:00:26,340 --> 00:00:28,470
+cameras in 45
+states.
+
+13
+00:00:28,700 --> 00:00:30,880
+The source shows this
+is possible because
+
+14
+00:00:30,880 --> 00:00:33,470
+of a commercial platform,
+Flock Safety,
+
+15
+00:00:33,680 --> 00:00:37,100
+where over 75% of participating
+police departments
+
+16
+00:00:37,420 --> 00:00:39,820
+share their local camera
+data into a national
+
+17
+00:00:39,900 --> 00:00:40,360
+pool.
+
+18
+00:00:40,720 --> 00:00:43,360
+Any one of them can instantly
+search every other
+
+19
+00:00:43,420 --> 00:00:44,990
+network without a
+warrant.
+
+20
+00:00:45,220 --> 00:00:47,700
+A deputy in Texas could
+search cameras in
+
+21
+00:00:47,800 --> 00:00:49,380
+Washington or
+Illinois,
+
+22
+00:00:49,540 --> 00:00:51,000
+where abortion is
+legal,
+
+23
+00:00:51,180 --> 00:00:53,020
+without those states
+ever knowing.
+
+24
+00:00:53,300 --> 00:00:56,040
+This isn't just about
+one case in Texas.
+
+25
+00:00:56,240 --> 00:00:58,380
+This reveals that a
+de facto national
+
+26
+00:00:58,440 --> 00:01:00,740
+surveillance network
+already exists.
+
+27
+00:01:00,920 --> 00:01:02,910
+It was built by a
+private company,
+
+28
+00:01:03,130 --> 00:01:05,510
+operated by thousands
+of local departments
+
+29
+00:01:05,630 --> 00:01:07,280
+trading data for
+access,
+
+30
+00:01:07,490 --> 00:01:09,670
+and it operates with
+almost no federal
+
+31
+00:01:09,770 --> 00:01:10,290
+rules.
+
+32
+00:01:10,590 --> 00:01:13,030
+When technology
+erases state lines,
+
+33
+00:01:13,130 --> 00:01:15,210
+our legal protections
+get erased with
+
+34
+00:01:15,230 --> 00:01:15,550
+them.
+

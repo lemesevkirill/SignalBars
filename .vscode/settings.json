@@ -1,0 +1,17 @@
+{
+  "window.title": "${rootName}",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#182231",
+    "titleBar.activeForeground": "#CBD5E2",
+    "titleBar.inactiveBackground": "#131A24",
+    "titleBar.inactiveForeground": "#727C89",
+
+    "activityBar.background": "#151E2A",
+    "activityBar.foreground": "#BFCADB",
+    "activityBar.inactiveForeground": "#687484",
+
+    "statusBar.background": "#202D40",
+    "statusBar.foreground": "#CBD5E2",
+    "statusBar.debuggingBackground": "#3D4350"
+  }
+}

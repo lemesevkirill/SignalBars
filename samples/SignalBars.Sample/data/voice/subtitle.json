@@ -1,0 +1,277 @@
+{
+  "sourceText": "We\u0027ve been talking about privacy versus security for years. We talk about local cameras versus national databases. But a single search from a Texas sheriff\u0027s office changes the terms of that debate completely.\n\nIt wasn\u0027t just a bad apple. It was the system itself.\n\nA deputy in Texas typed a reason into a search log: \u0022had an abortion, search for female.\u0022 With that, a query swept across 83,000 cameras in 45 states. The source shows this is possible because of a commercial platform, Flock Safety, where over 75% of participating police departments share their local camera data into a national pool.\n\nAny one of them can instantly search every other network without a warrant. A deputy in Texas could search cameras in Washington or Illinois, where abortion is legal, without those states ever knowing.\n\nThis isn\u0027t just about one case in Texas. This reveals that a de facto national surveillance network already exists. It was built by a private company, operated by thousands of local departments trading data for access, and it operates with almost no federal rules.\n\nWhen technology erases state lines, our legal protections get erased with them.",
+  "segments": [
+    {
+      "index": 1,
+      "text": "We\u0027ve been talking\nabout privacy versus",
+      "startMs": 100,
+      "endMs": 2060,
+      "sourceCharStart": 0,
+      "sourceCharEndExclusive": 39
+    },
+    {
+      "index": 2,
+      "text": "security for years.",
+      "startMs": 2120,
+      "endMs": 3580,
+      "sourceCharStart": 40,
+      "sourceCharEndExclusive": 59
+    },
+    {
+      "index": 3,
+      "text": "We talk about local cameras\nversus national",
+      "startMs": 3800,
+      "endMs": 6220,
+      "sourceCharStart": 60,
+      "sourceCharEndExclusive": 103
+    },
+    {
+      "index": 4,
+      "text": "databases. But a single\nsearch from a Texas",
+      "startMs": 6260,
+      "endMs": 9220,
+      "sourceCharStart": 104,
+      "sourceCharEndExclusive": 147
+    },
+    {
+      "index": 5,
+      "text": "sheriff\u0027s office changes\nthe terms of that",
+      "startMs": 9320,
+      "endMs": 11660,
+      "sourceCharStart": 148,
+      "sourceCharEndExclusive": 190
+    },
+    {
+      "index": 6,
+      "text": "debate completely.",
+      "startMs": 11700,
+      "endMs": 12960,
+      "sourceCharStart": 191,
+      "sourceCharEndExclusive": 209
+    },
+    {
+      "index": 7,
+      "text": "It wasn\u0027t just a bad\napple.",
+      "startMs": 13320,
+      "endMs": 15060,
+      "sourceCharStart": 211,
+      "sourceCharEndExclusive": 238
+    },
+    {
+      "index": 8,
+      "text": "It was the system\nitself.",
+      "startMs": 15240,
+      "endMs": 16650,
+      "sourceCharStart": 239,
+      "sourceCharEndExclusive": 264
+    },
+    {
+      "index": 9,
+      "text": "A deputy in Texas typed\na reason into a",
+      "startMs": 16980,
+      "endMs": 19420,
+      "sourceCharStart": 266,
+      "sourceCharEndExclusive": 305
+    },
+    {
+      "index": 10,
+      "text": "search log: \u0022had an abortion,\nsearch for female.",
+      "startMs": 19520,
+      "endMs": 22720,
+      "sourceCharStart": 306,
+      "sourceCharEndExclusive": 354
+    },
+    {
+      "index": 11,
+      "text": "\u0022 With that, a query\nswept across 83,000",
+      "startMs": 22720,
+      "endMs": 26330,
+      "sourceCharStart": 354,
+      "sourceCharEndExclusive": 394
+    },
+    {
+      "index": 12,
+      "text": "cameras in 45\nstates.",
+      "startMs": 26340,
+      "endMs": 28470,
+      "sourceCharStart": 395,
+      "sourceCharEndExclusive": 416
+    },
+    {
+      "index": 13,
+      "text": "The source shows this\nis possible because",
+      "startMs": 28700,
+      "endMs": 30880,
+      "sourceCharStart": 417,
+      "sourceCharEndExclusive": 458
+    },
+    {
+      "index": 14,
+      "text": "of a commercial platform,\nFlock Safety,",
+      "startMs": 30880,
+      "endMs": 33470,
+      "sourceCharStart": 459,
+      "sourceCharEndExclusive": 498
+    },
+    {
+      "index": 15,
+      "text": "where over 75% of participating\npolice departments",
+      "startMs": 33680,
+      "endMs": 37100,
+      "sourceCharStart": 499,
+      "sourceCharEndExclusive": 549
+    },
+    {
+      "index": 16,
+      "text": "share their local camera\ndata into a national",
+      "startMs": 37420,
+      "endMs": 39820,
+      "sourceCharStart": 550,
+      "sourceCharEndExclusive": 595
+    },
+    {
+      "index": 17,
+      "text": "pool.",
+      "startMs": 39900,
+      "endMs": 40360,
+      "sourceCharStart": 596,
+      "sourceCharEndExclusive": 601
+    },
+    {
+      "index": 18,
+      "text": "Any one of them can instantly\nsearch every other",
+      "startMs": 40720,
+      "endMs": 43360,
+      "sourceCharStart": 603,
+      "sourceCharEndExclusive": 651
+    },
+    {
+      "index": 19,
+      "text": "network without a\nwarrant.",
+      "startMs": 43420,
+      "endMs": 44990,
+      "sourceCharStart": 652,
+      "sourceCharEndExclusive": 678
+    },
+    {
+      "index": 20,
+      "text": "A deputy in Texas could\nsearch cameras in",
+      "startMs": 45220,
+      "endMs": 47700,
+      "sourceCharStart": 679,
+      "sourceCharEndExclusive": 720
+    },
+    {
+      "index": 21,
+      "text": "Washington or\nIllinois,",
+      "startMs": 47800,
+      "endMs": 49380,
+      "sourceCharStart": 721,
+      "sourceCharEndExclusive": 744
+    },
+    {
+      "index": 22,
+      "text": "where abortion is\nlegal,",
+      "startMs": 49540,
+      "endMs": 51000,
+      "sourceCharStart": 745,
+      "sourceCharEndExclusive": 769
+    },
+    {
+      "index": 23,
+      "text": "without those states\never knowing.",
+      "startMs": 51180,
+      "endMs": 53020,
+      "sourceCharStart": 770,
+      "sourceCharEndExclusive": 804
+    },
+    {
+      "index": 24,
+      "text": "This isn\u0027t just about\none case in Texas.",
+      "startMs": 53300,
+      "endMs": 56040,
+      "sourceCharStart": 806,
+      "sourceCharEndExclusive": 846
+    },
+    {
+      "index": 25,
+      "text": "This reveals that a\nde facto national",
+      "startMs": 56240,
+      "endMs": 58380,
+      "sourceCharStart": 847,
+      "sourceCharEndExclusive": 884
+    },
+    {
+      "index": 26,
+      "text": "surveillance network\nalready exists.",
+      "startMs": 58440,
+      "endMs": 60740,
+      "sourceCharStart": 885,
+      "sourceCharEndExclusive": 921
+    },
+    {
+      "index": 27,
+      "text": "It was built by a\nprivate company,",
+      "startMs": 60920,
+      "endMs": 62910,
+      "sourceCharStart": 922,
+      "sourceCharEndExclusive": 956
+    },
+    {
+      "index": 28,
+      "text": "operated by thousands\nof local departments",
+      "startMs": 63130,
+      "endMs": 65510,
+      "sourceCharStart": 957,
+      "sourceCharEndExclusive": 999
+    },
+    {
+      "index": 29,
+      "text": "trading data for\naccess,",
+      "startMs": 65630,
+      "endMs": 67280,
+      "sourceCharStart": 1000,
+      "sourceCharEndExclusive": 1024
+    },
+    {
+      "index": 30,
+      "text": "and it operates with\nalmost no federal",
+      "startMs": 67490,
+      "endMs": 69670,
+      "sourceCharStart": 1025,
+      "sourceCharEndExclusive": 1063
+    },
+    {
+      "index": 31,
+      "text": "rules.",
+      "startMs": 69770,
+      "endMs": 70290,
+      "sourceCharStart": 1064,
+      "sourceCharEndExclusive": 1070
+    },
+    {
+      "index": 32,
+      "text": "When technology\nerases state lines,",
+      "startMs": 70590,
+      "endMs": 73030,
+      "sourceCharStart": 1072,
+      "sourceCharEndExclusive": 1107
+    },
+    {
+      "index": 33,
+      "text": "our legal protections\nget erased with",
+      "startMs": 73130,
+      "endMs": 75210,
+      "sourceCharStart": 1108,
+      "sourceCharEndExclusive": 1145
+    },
+    {
+      "index": 34,
+      "text": "them.",
+      "startMs": 75230,
+      "endMs": 75550,
+      "sourceCharStart": 1146,
+      "sourceCharEndExclusive": 1151
+    }
+  ]
+}
