@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>SignalBars</PackageId>
+    <AssemblyName>SignalBars</AssemblyName>
+    <RootNamespace>SignalBars</RootNamespace>
+    <Version>0.1.0-alpha.1</Version>
+    <PackageVersion>0.1.0-alpha.1</PackageVersion>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+</Project>
